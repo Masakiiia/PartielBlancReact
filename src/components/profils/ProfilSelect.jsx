@@ -7,9 +7,9 @@ export default function ProfilSelect({ profils, valeur, onChoixChange }) {
                 value={valeur}
                 onChange={(event) => onChoixChange(event.target.value)}
             >
-                {profils.map((item) => (
-                    <option key={item.id} value={item.id}>
-                        {item.nom}
+                {profils.map((profil) => (
+                    <option key={profil.id} value={profil.id}>
+                        {profil.nom}
                     </option>
                 ))}
             </select>

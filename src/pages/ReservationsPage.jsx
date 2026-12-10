@@ -2,19 +2,28 @@ import ReservationList from "../components/reservations/ReservationList.jsx";
 import {useEffect, useState} from "react";
 
 export default function ReservationsPage({profilActif}) {
-    const [reservations, setReservations] = useState([])
+    const [reservations, setReservations] = useState([]);
+    const [ateliers, setAteliers] = useState([]);
+
     useEffect(() => {
         fetch("http://localhost:3001/reservations")
             .then(response => response.json())
-            .then(data => setReservations(data))
-    })
+            .then(data => setReservations(data));
+
+        fetch("http://localhost:3001/ateliers")
+            .then(response => response.json())
+            .then(data => setAteliers(data));
+    }, []);
+
+    const mesReservations = reservations.filter(
+        (reservation) => reservation.profilId === profilActif
+    );
+
     return (
         <main>
-            <h1>Mes Reservations</h1>
+            <h1>Mes Réservations</h1>
             <p>Espace : {profilActif}</p>
-            <section>
-                <ReservationList reservations={reservations} setReservations={setReservations} />
-            </section>
+            <ReservationList reservations={mesReservations} ateliers={ateliers} />
         </main>
-    )
+    );
 }
