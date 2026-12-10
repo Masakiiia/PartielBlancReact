@@ -1,0 +1,9 @@
+.atelier-list{
+    display: flex;
+    flex-direction: row;
+}
+@media (max-width: 768px) {
+    .atelier-list {
+        flex-direction: column;
+    }
+}

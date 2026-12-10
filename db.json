@@ -1,0 +1,123 @@
+{
+  "profils": [
+    {
+      "id": "lea",
+      "nom": "Léa Martin",
+      "role": "Participante",
+      "avatar": "LM"
+    },
+    {
+      "id": "nabil",
+      "nom": "Nabil Bensaïd",
+      "role": "Participant",
+      "avatar": "NB"
+    },
+    {
+      "id": "emma",
+      "nom": "Emma Petit",
+      "role": "Participante",
+      "avatar": "EP"
+    }
+  ],
+  "ateliers": [
+    {
+      "id": 1,
+      "titre": "Initiation à React",
+      "categorie": "Numérique",
+      "duree": 90,
+      "places": 12,
+      "description": "Comprendre composants, JSX et propriétés.",
+      "image": "/images/atelier-01.svg"
+    },
+    {
+      "id": 2,
+      "titre": "Accessibilité web",
+      "categorie": "Numérique",
+      "duree": 60,
+      "places": 8,
+      "description": "Tester une interface au clavier et améliorer les formulaires.",
+      "image": "/images/atelier-02.svg"
+    },
+    {
+      "id": 3,
+      "titre": "Créer un potager",
+      "categorie": "Nature",
+      "duree": 120,
+      "places": 10,
+      "description": "Concevoir un carré potager adapté à la saison.",
+      "image": "/images/atelier-03.svg"
+    },
+    {
+      "id": 4,
+      "titre": "Initiation au dessin",
+      "categorie": "Création",
+      "duree": 75,
+      "places": 6,
+      "description": "Observer les formes et réaliser un carnet graphique.",
+      "image": "/images/atelier-04.svg"
+    },
+    {
+      "id": 5,
+      "titre": "Cuisine de saison",
+      "categorie": "Nature",
+      "duree": 105,
+      "places": 9,
+      "description": "Composer une recette avec des produits de saison.",
+      "image": "/images/atelier-05.svg"
+    },
+    {
+      "id": 6,
+      "titre": "Photographie mobile",
+      "categorie": "Création",
+      "duree": 45,
+      "places": 15,
+      "description": "Maîtriser le cadrage et la lumière naturelle.",
+      "image": "/images/atelier-06.svg"
+    },
+    {
+      "id": 7,
+      "titre": "JavaScript pratique",
+      "categorie": "Numérique",
+      "duree": 80,
+      "places": 11,
+      "description": "Manipuler tableaux, filtres et événements.",
+      "image": "/images/atelier-07.svg"
+    },
+    {
+      "id": 8,
+      "titre": "Impression végétale",
+      "categorie": "Création",
+      "duree": 110,
+      "places": 7,
+      "description": "Créer des motifs avec des plantes locales.",
+      "image": "/images/atelier-08.svg"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 101,
+      "profilId": "lea",
+      "atelierId": 1
+    },
+    {
+      "id": 102,
+      "profilId": "lea",
+      "atelierId": 4
+    },
+    {
+      "id": 103,
+      "profilId": "nabil",
+      "atelierId": 2
+    },
+    {
+      "id": 104,
+      "profilId": "emma",
+      "atelierId": 3
+    },
+    {
+      "id": 105,
+      "profilId": "emma",
+      "atelierId": 6
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.atelier-card{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    width: 200px;
+    margin: 15px;
+    text-align: center;
+}
+.atelier-card img{
+    width: 200px;
+}
+h2{
+    color: var(--dore);
+}
+p{
+    color: var(--text);
+}
