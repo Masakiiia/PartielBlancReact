@@ -1,8 +1,13 @@
 import AtelierList from "../components/ateliers/AtelierList.jsx";
 import {useEffect, useState} from "react";
+import AtelierFilter from "../components/ateliers/AtelierFilter.jsx";
 
 export default function AteliersPage({profilActif}) {
     const [ateliers, setAteliers] = useState([]);
+    const [categories, setCategories] = useState("Toutes");
+    const visibles = ateliers.filter((a) =>
+        categories === "Toutes" || a.categorie === categories
+    );
     useEffect(() => {
         fetch("http://localhost:3001/ateliers")
             .then(response => response.json())
@@ -13,7 +18,8 @@ export default function AteliersPage({profilActif}) {
             <p>Espace : {profilActif}</p>
             <section>
                 <h1>Ateliers</h1>
-                <AtelierList ateliers={ateliers} setAteliers={setAteliers} />
+                <AtelierFilter categorie={categories} onCategorieChange={setCategories} />
+                <AtelierList ateliers={visibles} setAteliers={setAteliers} />
             </section>
         </main>
     )
