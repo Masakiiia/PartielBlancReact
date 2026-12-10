@@ -14,3 +14,8 @@ npm run dev
 
 - afficher le nombre de réservations initiales par profil et le nombre d'ateliers ajoutés à sa sélection locale.
 - afficher les réservations initiales du profil actif en croisant les collections reservations et ateliers, avec un état vide pertinent.
+
+## Sources utilisées
+
+- Plateforme de cours : https://plateforme-applicative.sas-sparka-ess.com/
+- W3School : https://www.w3schools.com/
