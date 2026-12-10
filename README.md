@@ -12,3 +12,5 @@ npm run dev
 
 ## Difficultées rencontrées
 
+- afficher le nombre de réservations initiales par profil et le nombre d'ateliers ajoutés à sa sélection locale.
+- afficher les réservations initiales du profil actif en croisant les collections reservations et ateliers, avec un état vide pertinent.

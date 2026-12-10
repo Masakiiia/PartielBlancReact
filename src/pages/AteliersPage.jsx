@@ -8,6 +8,9 @@ export default function AteliersPage({profilActif}) {
     const visibles = ateliers.filter((a) =>
         categories === "Toutes" || a.categorie === categories
     );
+    const total = visibles.reduce(
+        (somme, ateliers) => somme + ateliers.duree, 0
+    );
     useEffect(() => {
         fetch("http://localhost:3001/ateliers")
             .then(response => response.json())
@@ -19,6 +22,7 @@ export default function AteliersPage({profilActif}) {
             <section>
                 <h1>Ateliers</h1>
                 <AtelierFilter categorie={categories} onCategorieChange={setCategories} />
+                <p>{visibles.length} atelier(s), total : {total} minutes</p>
                 <AtelierList ateliers={visibles} setAteliers={setAteliers} />
             </section>
         </main>
