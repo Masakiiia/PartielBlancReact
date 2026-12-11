@@ -31,12 +31,7 @@ export default function App() {
 
   return (
     <>
-      <Header profilActif={profilActif} setProfilActif={setProfilActif} />
-        <ProfilSelect
-            profils={profils}
-            valeur={profilActif}
-            onChoixChange={setProfilActif}
-        />
+      <Header profilActif={profilActif} setProfilActif={setProfilActif} profils={profils} />
       <Routes>
         <Route path="/" element={<HomePage profilActif={profilActif} profils={profils} selections={selections} />} />
         <Route path="/ateliers" element={<AteliersPage profilActif={profilActif} selections={selections} onAjouter={ajouterAtelier} />} />
