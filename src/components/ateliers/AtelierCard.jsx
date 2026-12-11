@@ -1,5 +1,5 @@
 import "./AtelierCard.css"
-export default function AtelierCard({titre, categorie, duree, places, description, image}) {
+export default function AtelierCard({titre, categorie, duree, places, description, image, id, onAjouter, indisponible = false}) {
     return (
         <article>
             <div className="atelier-card">
@@ -9,6 +9,15 @@ export default function AtelierCard({titre, categorie, duree, places, descriptio
                 <p>{duree} minutes</p>
                 <p>{places} places restantes</p>
                 <p>{description}</p>
+                {onAjouter && (
+                    <button
+                        type="button"
+                        disabled={indisponible}
+                        onClick={() => onAjouter(id)}
+                    >
+                        {indisponible ? "Déjà réservé ou sélectionné" : "Ajouter à ma sélection"}
+                    </button>
+                )}
             </div>
         </article>
     )

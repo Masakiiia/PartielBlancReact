@@ -1,9 +1,7 @@
 .atelier-list{
     display: flex;
-    flex-direction: row;
-}
-@media (max-width: 768px) {
-    .atelier-list {
-        flex-direction: column;
-    }
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
 }

@@ -1,7 +1,7 @@
 import ReservationList from "../components/reservations/ReservationList.jsx";
 import {useEffect, useState} from "react";
 
-export default function ReservationsPage({profilActif}) {
+export default function ReservationsPage({profilActif, selections}) {
     const [reservations, setReservations] = useState([]);
     const [ateliers, setAteliers] = useState([]);
 
@@ -15,7 +15,7 @@ export default function ReservationsPage({profilActif}) {
             .then(data => setAteliers(data));
     }, []);
 
-    const mesReservations = reservations.filter(
+    const mesReservations = [...reservations, ...selections].filter(
         (reservation) => reservation.profilId === profilActif
     );
 

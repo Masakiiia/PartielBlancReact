@@ -6,7 +6,7 @@ export default function ReservationList({reservations, ateliers}) {
             {reservations.map((reservation) => {
                 const atelier = ateliers.find((a) => String(a.id) === String(reservation.atelierId));
                 if (!atelier) return null;
-                return <AtelierCard key={reservation.id} {...atelier} />;
+                return <AtelierCard key={`${reservation.profilId}-${reservation.atelierId}`} {...atelier} />;
             })}
         </section>
     );

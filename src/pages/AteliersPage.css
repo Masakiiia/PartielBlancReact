@@ -1,0 +1,9 @@
+.atelier {
+    margin: 0 -5px;
+}
+
+.atelier:after {
+    content: "";
+    display: table;
+    clear: both;
+}
